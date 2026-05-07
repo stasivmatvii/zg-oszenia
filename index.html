@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZGŁOSZENIA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Zgłoszenia wydarzeń</h1>
+    </header>
+
+    <main>
+
+        <section class="lewa">
+            <h2>Personel</h2>
+
+            <form>
+                <input type="radio" name="osoba" id="policjant" checked>
+                <label for="policjant">Policjant</label>
+
+                <input type="radio" name="osoba" id="ratownik">
+                <label for="ratownik">Ratownik</label>
+
+                <button type="submit">Pokaż</button>
+            </form>
+
+            <table>
+                <tr>
+                    <th>Id</th>
+                    <th>Imię</th>
+                    <th>Nazwisko</th>
+                </tr>
+
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="prawa">
+            <h2>Nowe zgłoszenie</h2>
+
+            <ol>
+                <li></li>
+                <li></li>
+                <li></li>
+            </ol>
+
+            <form action="index.html" method="post">
+                <label for="idOsoby">Wybierz id osoby z listy: </label>
+                <input type="number" id="idOsoby" name="idOsoby">
+
+                <button type="submit">Dodaj zgłoszenie</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Stronę wykonał: Matvii Stasiv</p>
+    </footer>
+
+</body>
+</html>
